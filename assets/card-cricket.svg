@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290">
+<defs>
+  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1224"/><stop offset="1" stop-color="#0a0f1f"/></linearGradient>
+  <radialGradient id="g" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#38bdf8" stop-opacity=".22"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  text { font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  .shine { animation: sh 6s ease-in-out infinite; }
+  @keyframes sh { 0%,100% { stroke-opacity:.55 } 50% { stroke-opacity:1 } }
+</style>
+<rect x="1.5" y="1.5" width="597" height="287" rx="18" fill="url(#bg)"/>
+<rect x="1.5" y="1.5" width="597" height="287" rx="18" fill="url(#g)"/>
+<rect x="1.5" y="1.5" width="597" height="287" rx="18" fill="none" stroke="url(#b)" stroke-width="2" class="shine"/>
+<g transform="translate(32,30)"><rect width="46" height="46" rx="12" fill="#4ade80" fill-opacity=".14" stroke="#4ade80" stroke-opacity=".5"/><g fill="none" stroke="#4ade80" stroke-width="2"><rect x="18" y="9" width="10" height="18" rx="5"/><path d="M13 23a10 10 0 0 0 20 0M23 33v5"/></g><path d="M8 20v6M38 18v10M5 22v2M41 21v4" stroke="#38bdf8" stroke-width="2"/></g>
+<text x="92" y="50" fill="#94a3b8" font-size="13" letter-spacing="2" font-weight="600">VISION + SPEECH</text>
+<text x="92" y="80" fill="#f8fafc" font-size="27" font-weight="800">AI Cricket Commentary</text>
+<text x="568" y="62" fill="url(#b)" font-size="34" font-weight="800" text-anchor="end">3 models</text>
+<text x="568" y="84" fill="#94a3b8" font-size="12" text-anchor="end">chained end to end</text>
+<line x1="32" y1="104" x2="568" y2="104" stroke="#1e293b"/>
+<text x="32" y="132" fill="#cbd5e1" font-size="16">Upload a match clip and get it back commentated in</text><text x="32" y="156" fill="#cbd5e1" font-size="16">your language: GPT-4o vision writes it, my fine-</text><text x="32" y="180" fill="#cbd5e1" font-size="16">tuned model translates, Zonos TTS speaks it.</text>
+<rect x="32" y="232" width="95" height="28" rx="14" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".45"/><text x="80" y="251" fill="#4ade80" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">Vision LLM</text><rect x="135.0" y="232" width="102" height="28" rx="14" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".45"/><text x="186" y="251" fill="#4ade80" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">fine-tuning</text><rect x="245.5" y="232" width="42" height="28" rx="14" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".45"/><text x="267" y="251" fill="#4ade80" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">TTS</text><rect x="296.0" y="232" width="72" height="28" rx="14" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".45"/><text x="332" y="251" fill="#4ade80" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">FastAPI</text>
+</svg>

@@ -1,11 +1,10 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Jayavardhan&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20LLMs%20from%20scratch%20to%20shipped&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="header"/>
+  <img src="assets/hero.svg" width="100%" alt="Jayavardhan, AI Engineer"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/jayavardhan8907">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Training+small+language+models+from+scratch;Building+RAG+bots+and+multimodal+assistants;Computer+vision+for+medical+imaging;Local-first%2C+privacy-first+AI" alt="typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=640&lines=Training+small+language+models+from+scratch;Building+RAG+bots+and+multimodal+assistants;Computer+vision+for+medical+imaging;Local-first%2C+privacy-first+AI" alt="typing intro"/>
   </a>
 </p>
 
@@ -14,68 +13,25 @@
   <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=jayavardhan8907&style=for-the-badge&color=0e75b6&label=Profile+views" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=jayavardhan8907&style=for-the-badge&color=7c3aed&label=Profile+views" alt="profile views"/>
 </p>
 
----
+<br/>
 
-### 👋 About me
+<p align="center">
+  <img src="assets/terminal.svg" width="92%" alt="neofetch-style card: role, focus, current work and stack"/>
+</p>
 
-```python
-class Jayavardhan:
-    role      = "AI Engineer"
-    focus     = ["small language models", "RAG & agents", "multimodal assistants", "medical vision"]
-    approach  = "evidence first: if it isn't measured, it isn't done"
-    currently = "training an 85M-parameter assistant model from scratch (SelfLM)"
-    ask_me    = ["tokenizers & training runs", "RAG pipelines", "shipping LLM apps end to end"]
-```
+## 🚀 Featured work
 
-- 🧠 I like owning the whole stack: data → training → evaluation → a UI people can actually use
-- 🔒 I care about **local-first, private AI**: models that run on your machine and never act without your confirmation
-- 🏆 Latest: **SelfLM**, submitted to OpenAI Build Week (*Apps for Your Life* track)
-
----
-
-### 🚀 Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🧬 [SelfLM](https://github.com/jayavardhan8907/selflm-private)
-A **scratch-trained 85M-parameter language model** for a private, on-device personal assistant. Custom tokenizer, GQA architecture, exact-resume training, held-out BPB gates, and confirmation-gated call/message tools. Inference never leaves the machine.
-
-`PyTorch` `LLM training` `Tool calling` `Local-first`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🤖 [OmniQueryBot](https://github.com/jayavardhan8907/OmniQueryBot)
-A **hybrid GenAI Telegram bot**: `/ask` answers from a local RAG knowledge base with source snippets; `/image` captions and tags photos. Query rewriting, an embedding cache, SQLite memory, and switchable **Ollama / Gemini** backends.
-
-`RAG` `Telegram` `Ollama` `Gemini` `Docker`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🫁 [AI-Driven Lung CT Analysis](https://github.com/jayavardhan8907/AI-DRIVEN_LUNG_CT_ANALYSIS)
-Fine-tuned a **Vision Transformer** to flag possible cancerous regions in lung CT scans, then used an LLM to turn predictions into readable clinical-style reports.
-
-`ViT` `Transformers` `Medical imaging` `LLM reports`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🏏 [AI Cricket Commentary](https://github.com/jayavardhan8907/cricket-commentary)
-Upload a match clip and get it back **commentated in your language**: GPT-4o-mini vision writes the commentary, a **custom fine-tuned translation model** localises it, and Zonos TTS speaks it over the video.
-
-`Vision LLM` `Fine-tuning` `TTS` `FastAPI`
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/jayavardhan8907/selflm-private"><img src="assets/card-selflm.svg" width="49%" alt="SelfLM"/></a>
+  <a href="https://github.com/jayavardhan8907/OmniQueryBot"><img src="assets/card-omniquery.svg" width="49%" alt="OmniQueryBot"/></a>
+  <a href="https://github.com/jayavardhan8907/cricket-commentary"><img src="assets/card-cricket.svg" width="49%" alt="AI Cricket Commentary"/></a>
+  <a href="https://github.com/jayavardhan8907/AI-DRIVEN_LUNG_CT_ANALYSIS"><img src="assets/card-lungct.svg" width="49%" alt="Lung CT Analysis"/></a>
+  <a href="https://github.com/jayavardhan8907/TrafficManagement"><img src="assets/card-traffic.svg" width="49%" alt="Smart Traffic Signals"/></a>
+  <a href="https://github.com/jayavardhan8907/YOJANA-SATHI"><img src="assets/card-yojana.svg" width="49%" alt="Yojana Sathi"/></a>
+</p>
 
 <details>
 <summary><b>📂 More things I've built</b></summary>
@@ -85,8 +41,6 @@ Upload a match clip and get it back **commentated in your language**: GPT-4o-min
 |---|---|---|
 | [PrepSmartAI](https://github.com/jayavardhan8907/PrepSmartAI) · [live](https://prep-smart-ai.vercel.app) | AI mock interviews with role-specific questions and graded feedback | Next.js, Gemini, PostgreSQL, Drizzle |
 | [Conversation Copilot](https://github.com/jayavardhan8907/AI-REAL-TIME-CONVERSATIONAL-SPEECH-TO-TEXT-ASSISTANT) | Listens live, transcribes with Whisper and suggests replies with Mistral-7B | Flask, Whisper, Replicate |
-| [TrafficManagement](https://github.com/jayavardhan8907/TrafficManagement) | Deep Q-learning traffic-light agent in SUMO that cut waiting time by about 64% | TensorFlow, SUMO |
-| [YOJANA-SATHI](https://github.com/jayavardhan8907/YOJANA-SATHI) | Offline RAG assistant for Indian government schemes (28 states and UTs plus central) | LangChain, Mistral-7B GGUF, FAISS |
 | [mistral_api](https://github.com/jayavardhan8907/mistral_api) | Cloud version of Yojana Sathi built on plain FAISS and the Mistral API | Mistral API, Streamlit |
 | [maths_yt](https://github.com/jayavardhan8907/maths_yt) | Turns YouTube lectures into study notes (Distil-Whisper + Gemini) | Transformers, Gemini |
 | [task-management-app](https://github.com/jayavardhan8907/task-management-app) | Drag-and-drop Kanban board | React |
@@ -94,19 +48,12 @@ Upload a match clip and get it back **commentated in your language**: GPT-4o-min
 
 </details>
 
----
-
-### 🛠️ Tech stack
+## 🛠️ Tech stack
 
 <p align="center">
-  <b>AI / ML</b><br/>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,anaconda&theme=dark" alt="AI/ML"/>
-  <br/><br/>
-  <b>Web & apps</b><br/>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,html,css&theme=dark" alt="Web"/>
-  <br/><br/>
-  <b>Data & infra</b><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,git,github,vercel,linux,powershell&theme=dark" alt="Infra"/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,anaconda,js,ts,react,nextjs,tailwind,nodejs&theme=dark&perline=11" alt="languages and frameworks"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,sqlite,docker,git,github,githubactions,vercel,linux,powershell&theme=dark&perline=11" alt="tools"/>
 </p>
 
 <p align="center">
@@ -115,13 +62,12 @@ Upload a match clip and get it back **commentated in your language**: GPT-4o-min
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
   <img src="https://img.shields.io/badge/Mistral-FA520F?style=flat-square&logo=mistralai&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
   <img src="https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=flat-square&logo=telegram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
 </p>
 
----
-
-### 📈 GitHub activity
+## 📈 Activity
 
 <!-- 3D contribution city: drawn daily by .github/workflows/3d-contrib.yml -->
 <p align="center">
@@ -129,7 +75,7 @@ Upload a match clip and get it back **commentated in your language**: GPT-4o-min
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jayavardhan8907&theme=tokyonight&hide_border=true&border_radius=10" alt="streak" height="170"/>
+  <img src="https://streak-stats.demolab.com?user=jayavardhan8907&theme=tokyonight&hide_border=true&border_radius=14&background=0A0F1F&ring=A78BFA&fire=F472B6&currStreakLabel=7DD3FC" alt="streak" width="70%"/>
 </p>
 
 <p align="center">
@@ -141,5 +87,5 @@ Upload a match clip and get it back **commentated in your language**: GPT-4o-min
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0f33,50:0d1430,100:070b1a&height=110&section=footer" width="100%" alt=""/>
 </p>

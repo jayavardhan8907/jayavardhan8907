@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290">
+<defs>
+  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1224"/><stop offset="1" stop-color="#0a0f1f"/></linearGradient>
+  <radialGradient id="g" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#fb923c" stop-opacity=".22"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  text { font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  .shine { animation: sh 6s ease-in-out infinite; }
+  @keyframes sh { 0%,100% { stroke-opacity:.55 } 50% { stroke-opacity:1 } }
+</style>
+<rect x="1.5" y="1.5" width="597" height="287" rx="18" fill="url(#bg)"/>
+<rect x="1.5" y="1.5" width="597" height="287" rx="18" fill="url(#g)"/>
+<rect x="1.5" y="1.5" width="597" height="287" rx="18" fill="none" stroke="url(#b)" stroke-width="2" class="shine"/>
+<g transform="translate(32,30)"><rect width="46" height="46" rx="12" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".5"/><g fill="none" stroke="#f472b6" stroke-width="2"><path d="M10 16v-6h6M30 10h6v6M36 30v6h-6M16 36h-6v-6"/><ellipse cx="18" cy="23" rx="4" ry="7"/><ellipse cx="28" cy="23" rx="4" ry="7"/></g><path d="M9 23h28" stroke="#fb923c" stroke-width="2"><animate attributeName="d" values="M9 14h28;M9 32h28;M9 14h28" dur="3s" repeatCount="indefinite"/></path></g>
+<text x="92" y="50" fill="#94a3b8" font-size="13" letter-spacing="2" font-weight="600">MEDICAL IMAGING</text>
+<text x="92" y="80" fill="#f8fafc" font-size="27" font-weight="800">Lung CT Analysis</text>
+<text x="568" y="62" fill="url(#b)" font-size="34" font-weight="800" text-anchor="end">ViT</text>
+<text x="568" y="84" fill="#94a3b8" font-size="12" text-anchor="end">fine-tuned classifier</text>
+<line x1="32" y1="104" x2="568" y2="104" stroke="#1e293b"/>
+<text x="32" y="132" fill="#cbd5e1" font-size="16">A fine-tuned Vision Transformer that flags possible</text><text x="32" y="156" fill="#cbd5e1" font-size="16">cancerous regions in lung CT scans, with an LLM</text><text x="32" y="180" fill="#cbd5e1" font-size="16">turning predictions into readable reports.</text>
+<rect x="32" y="232" width="42" height="28" rx="14" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="53" y="251" fill="#f472b6" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">ViT</text><rect x="82.5" y="232" width="118" height="28" rx="14" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="141" y="251" fill="#f472b6" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">healthcare AI</text><rect x="208.0" y="232" width="102" height="28" rx="14" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="259" y="251" fill="#f472b6" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">LLM reports</text>
+</svg>

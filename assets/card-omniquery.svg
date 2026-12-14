@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290">
+<defs>
+  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1224"/><stop offset="1" stop-color="#0a0f1f"/></linearGradient>
+  <radialGradient id="g" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#f472b6" stop-opacity=".22"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  text { font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  .shine { animation: sh 6s ease-in-out infinite; }
+  @keyframes sh { 0%,100% { stroke-opacity:.55 } 50% { stroke-opacity:1 } }
+</style>
+<rect x="1.5" y="1.5" width="597" height="287" rx="18" fill="url(#bg)"/>
+<rect x="1.5" y="1.5" width="597" height="287" rx="18" fill="url(#g)"/>
+<rect x="1.5" y="1.5" width="597" height="287" rx="18" fill="none" stroke="url(#b)" stroke-width="2" class="shine"/>
+<g transform="translate(32,30)"><rect width="46" height="46" rx="12" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/><g fill="none" stroke="#a78bfa" stroke-width="2"><rect x="11" y="15" width="24" height="18" rx="5"/><path d="M23 9v6M16 38h14"/><circle cx="23" cy="9" r="2" fill="#a78bfa"/></g><circle cx="18" cy="24" r="2.5" fill="#f472b6"/><circle cx="28" cy="24" r="2.5" fill="#f472b6"/></g>
+<text x="92" y="50" fill="#94a3b8" font-size="13" letter-spacing="2" font-weight="600">RAG + VISION BOT</text>
+<text x="92" y="80" fill="#f8fafc" font-size="27" font-weight="800">OmniQueryBot</text>
+<text x="568" y="62" fill="url(#b)" font-size="34" font-weight="800" text-anchor="end">2-in-1</text>
+<text x="568" y="84" fill="#94a3b8" font-size="12" text-anchor="end">text RAG + image AI</text>
+<line x1="32" y1="104" x2="568" y2="104" stroke="#1e293b"/>
+<text x="32" y="132" fill="#cbd5e1" font-size="16">A Telegram bot that answers from a local knowledge</text><text x="32" y="156" fill="#cbd5e1" font-size="16">base with sources, and captions + tags any photo.</text><text x="32" y="180" fill="#cbd5e1" font-size="16">Query rewriting, embedding cache, Ollama or Gemini.</text>
+<rect x="32" y="232" width="42" height="28" rx="14" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".45"/><text x="53" y="251" fill="#a78bfa" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">RAG</text><rect x="82.5" y="232" width="80" height="28" rx="14" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".45"/><text x="122" y="251" fill="#a78bfa" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">Telegram</text><rect x="170.5" y="232" width="65" height="28" rx="14" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".45"/><text x="203" y="251" fill="#a78bfa" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">Ollama</text><rect x="243.5" y="232" width="65" height="28" rx="14" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".45"/><text x="276" y="251" fill="#a78bfa" font-size="13" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">Docker</text>
+</svg>
