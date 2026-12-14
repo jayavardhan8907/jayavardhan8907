@@ -129,8 +129,7 @@ Upload a match clip and get it back **commentated in your language**: GPT-4o-min
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jayavardhan8907&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&border_radius=10&include_all_commits=true" alt="stats" height="165"/>
-  <img src="https://streak-stats.demolab.com?user=jayavardhan8907&theme=tokyonight&hide_border=true&border_radius=10" alt="streak" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=jayavardhan8907&theme=tokyonight&hide_border=true&border_radius=10" alt="streak" height="170"/>
 </p>
 
 <p align="center">
