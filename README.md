@@ -4,6 +4,15 @@ I train small language models from scratch and build assistants that work with d
 
 [Connect on LinkedIn](https://www.linkedin.com/in/jayavardhan-kolla-genai) · [Browse my repositories](https://github.com/jayavardhan8907?tab=repositories)
 
+## Open source
+
+<a href="https://github.com/jayavardhan8907?achievement=pull-shark&amp;tab=achievements"><img align="right" width="92" src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" alt="Pull Shark"></a>
+
+**[TensorPass · AI Connect](https://github.com/tensorpass/aiconnect)** &nbsp; · &nbsp; [2 merged fixes](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Ajayavardhan8907+is%3Amerged) &nbsp; · &nbsp; [Pull Shark](https://github.com/jayavardhan8907?tab=achievements)
+
+- [**#443**](https://github.com/tensorpass/aiconnect/pull/443) Stopped cancelled runs from starting another tool or model request.
+- [**#442**](https://github.com/tensorpass/aiconnect/pull/442) Fixed image limits when several tool results reuse the same cached image.
+
 ## Selected projects
 
 ### [AI Cricket Commentary](https://github.com/jayavardhan8907/cricket-commentary)
@@ -27,8 +36,12 @@ I fine-tuned a Vision Transformer to classify lung CT images in a medical imagin
 
 </details>
 
+## Contributions
+
+<img src="https://raw.githubusercontent.com/jayavardhan8907/jayavardhan8907/output/github-snake.svg" width="100%" alt="Animated GitHub contribution history">
+
 <details>
-<summary><strong>My contribution graph in 3D</strong></summary>
+<summary><strong>Explore the 3D view</strong></summary>
 
 <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D view of my GitHub contributions over the past year">
 
