@@ -6,7 +6,7 @@ I train small language models from scratch and build assistants that work with d
 
 ## Open source
 
-<a href="https://github.com/jayavardhan8907?achievement=pull-shark&amp;tab=achievements"><img align="right" width="92" src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" alt="Pull Shark"></a>
+<a href="https://github.com/jayavardhan8907?achievement=pull-shark&amp;tab=achievements"><img align="right" width="92" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark"></a>
 
 **[TensorPass · AI Connect](https://github.com/tensorpass/aiconnect)** &nbsp; · &nbsp; [2 merged fixes](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Ajayavardhan8907+is%3Amerged) &nbsp; · &nbsp; [Pull Shark](https://github.com/jayavardhan8907?tab=achievements)
 
