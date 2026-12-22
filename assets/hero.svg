@@ -1,44 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 244" width="1080" height="244">
+<title>Jayavardhan Kolla · AI Engineer</title>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#070b1a"/><stop offset=".55" stop-color="#0d1430"/><stop offset="1" stop-color="#1a0f33"/>
-  </linearGradient>
-  <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#7dd3fc"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
-    <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0;0.4 0;-0.4 0" dur="8s" repeatCount="indefinite"/>
-  </linearGradient>
-  <radialGradient id="glow1" cx="0.2" cy="0.1" r="0.6"><stop offset="0" stop-color="#38bdf8" stop-opacity=".28"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
-  <radialGradient id="glow2" cx="0.85" cy="0.9" r="0.6"><stop offset="0" stop-color="#c084fc" stop-opacity=".25"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
-  <clipPath id="r"><rect width="1200" height="320" rx="22"/></clipPath>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#080f20"/><stop offset="1" stop-color="#152444"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#4073ff" stop-opacity="0"/><stop offset=".46" stop-color="#957aff"/><stop offset="1" stop-color="#55fbe4"/></linearGradient>
+<clipPath id="clip"><rect width="1080" height="244" rx="22"/></clipPath>
 </defs>
-<style>
-  .edge { stroke:#7dd3fc; stroke-width:1; opacity:.12; animation: flick 4s ease-in-out infinite; }
-  .node { fill:#a5f3fc; animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin:center; }
-  @keyframes flick { 0%,100% { opacity:.08 } 50% { opacity:.42 } }
-  @keyframes pulse { 0%,100% { opacity:.45; transform:scale(1) } 50% { opacity:1; transform:scale(1.6) } }
-  .fade { opacity:0; animation: in .9s ease-out forwards; }
-  @keyframes in { from { opacity:0; transform:translateY(10px) } to { opacity:1; transform:translateY(0) } }
-  .cursor { animation: blink 1s steps(1) infinite; }
-  @keyframes blink { 50% { opacity:0 } }
-</style>
-<g clip-path="url(#r)">
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <rect width="1200" height="320" fill="url(#grid)"/>
-  <rect width="1200" height="320" fill="url(#glow1)"/>
-  <rect width="1200" height="320" fill="url(#glow2)"/>
-  <g><line x1="951" y1="107" x2="1024" y2="54" class="edge" style="animation-delay:0.11s"/><line x1="951" y1="107" x2="994" y2="59" class="edge" style="animation-delay:0.33s"/><line x1="951" y1="107" x2="848" y2="61" class="edge" style="animation-delay:1.10s"/><line x1="951" y1="107" x2="1026" y2="55" class="edge" style="animation-delay:1.21s"/><line x1="951" y1="107" x2="846" y2="53" class="edge" style="animation-delay:1.32s"/><line x1="951" y1="107" x2="1049" y2="103" class="edge" style="animation-delay:1.54s"/><line x1="951" y1="107" x2="926" y2="157" class="edge" style="animation-delay:2.53s"/><line x1="1024" y1="54" x2="994" y2="59" class="edge" style="animation-delay:0.70s"/><line x1="1024" y1="54" x2="1026" y2="55" class="edge" style="animation-delay:1.58s"/><line x1="1024" y1="54" x2="1049" y2="103" class="edge" style="animation-delay:1.91s"/><line x1="694" y1="78" x2="658" y2="74" class="edge" style="animation-delay:1.29s"/><line x1="694" y1="78" x2="691" y2="153" class="edge" style="animation-delay:1.51s"/><line x1="694" y1="78" x2="680" y2="93" class="edge" style="animation-delay:1.73s"/><line x1="694" y1="78" x2="756" y2="178" class="edge" style="animation-delay:2.17s"/><line x1="694" y1="78" x2="740" y2="187" class="edge" style="animation-delay:2.39s"/><line x1="694" y1="78" x2="805" y2="82" class="edge" style="animation-delay:2.50s"/><line x1="694" y1="78" x2="719" y2="62" class="edge" style="animation-delay:2.72s"/><line x1="694" y1="78" x2="681" y2="135" class="edge" style="animation-delay:2.83s"/><line x1="694" y1="78" x2="703" y2="183" class="edge" style="animation-delay:3.49s"/><line x1="994" y1="59" x2="1026" y2="55" class="edge" style="animation-delay:2.32s"/><line x1="994" y1="59" x2="1049" y2="103" class="edge" style="animation-delay:2.65s"/><line x1="994" y1="59" x2="926" y2="157" class="edge" style="animation-delay:3.64s"/><line x1="1139" y1="139" x2="1049" y2="103" class="edge" style="animation-delay:3.02s"/><line x1="1139" y1="139" x2="1128" y2="248" class="edge" style="animation-delay:3.68s"/><line x1="1139" y1="139" x2="1084" y2="215" class="edge" style="animation-delay:3.90s"/><line x1="658" y1="74" x2="691" y2="153" class="edge" style="animation-delay:2.62s"/><line x1="658" y1="74" x2="680" y2="93" class="edge" style="animation-delay:2.84s"/><line x1="658" y1="74" x2="719" y2="62" class="edge" style="animation-delay:3.83s"/><line x1="658" y1="74" x2="681" y2="135" class="edge" style="animation-delay:3.94s"/><line x1="658" y1="74" x2="703" y2="183" class="edge" style="animation-delay:0.60s"/><line x1="1064" y1="244" x2="1128" y2="248" class="edge" style="animation-delay:0.42s"/><line x1="1064" y1="244" x2="1084" y2="215" class="edge" style="animation-delay:0.64s"/><line x1="691" y1="153" x2="712" y2="247" class="edge" style="animation-delay:3.47s"/><line x1="691" y1="153" x2="680" y2="93" class="edge" style="animation-delay:3.58s"/><line x1="691" y1="153" x2="756" y2="178" class="edge" style="animation-delay:0.02s"/><line x1="691" y1="153" x2="740" y2="187" class="edge" style="animation-delay:0.24s"/><line x1="691" y1="153" x2="719" y2="62" class="edge" style="animation-delay:0.57s"/><line x1="691" y1="153" x2="681" y2="135" class="edge" style="animation-delay:0.68s"/><line x1="691" y1="153" x2="804" y2="154" class="edge" style="animation-delay:1.23s"/><line x1="691" y1="153" x2="703" y2="183" class="edge" style="animation-delay:1.34s"/><line x1="712" y1="247" x2="756" y2="178" class="edge" style="animation-delay:0.39s"/><line x1="712" y1="247" x2="740" y2="187" class="edge" style="animation-delay:0.61s"/><line x1="712" y1="247" x2="812" y2="220" class="edge" style="animation-delay:0.83s"/><line x1="712" y1="247" x2="681" y2="135" class="edge" style="animation-delay:1.05s"/><line x1="712" y1="247" x2="703" y2="183" class="edge" style="animation-delay:1.71s"/><line x1="680" y1="93" x2="756" y2="178" class="edge" style="animation-delay:0.76s"/><line x1="680" y1="93" x2="740" y2="187" class="edge" style="animation-delay:0.98s"/><line x1="680" y1="93" x2="719" y2="62" class="edge" style="animation-delay:1.31s"/><line x1="680" y1="93" x2="681" y2="135" class="edge" style="animation-delay:1.42s"/><line x1="680" y1="93" x2="703" y2="183" class="edge" style="animation-delay:2.08s"/><line x1="848" y1="61" x2="846" y2="53" class="edge" style="animation-delay:1.02s"/><line x1="848" y1="61" x2="805" y2="82" class="edge" style="animation-delay:1.46s"/><line x1="848" y1="61" x2="804" y2="154" class="edge" style="animation-delay:2.34s"/><line x1="1026" y1="55" x2="1049" y2="103" class="edge" style="animation-delay:1.61s"/><line x1="846" y1="53" x2="805" y2="82" class="edge" style="animation-delay:2.20s"/><line x1="846" y1="53" x2="804" y2="154" class="edge" style="animation-delay:3.08s"/><line x1="756" y1="178" x2="740" y2="187" class="edge" style="animation-delay:2.46s"/><line x1="756" y1="178" x2="805" y2="82" class="edge" style="animation-delay:2.57s"/><line x1="756" y1="178" x2="812" y2="220" class="edge" style="animation-delay:2.68s"/><line x1="756" y1="178" x2="681" y2="135" class="edge" style="animation-delay:2.90s"/><line x1="756" y1="178" x2="804" y2="154" class="edge" style="animation-delay:3.45s"/><line x1="756" y1="178" x2="703" y2="183" class="edge" style="animation-delay:3.56s"/><line x1="1049" y1="103" x2="1084" y2="215" class="edge" style="animation-delay:3.60s"/><line x1="740" y1="187" x2="812" y2="220" class="edge" style="animation-delay:3.42s"/><line x1="740" y1="187" x2="681" y2="135" class="edge" style="animation-delay:3.64s"/><line x1="740" y1="187" x2="804" y2="154" class="edge" style="animation-delay:0.19s"/><line x1="740" y1="187" x2="703" y2="183" class="edge" style="animation-delay:0.30s"/><line x1="805" y1="82" x2="719" y2="62" class="edge" style="animation-delay:3.90s"/><line x1="805" y1="82" x2="804" y2="154" class="edge" style="animation-delay:0.56s"/><line x1="812" y1="220" x2="804" y2="154" class="edge" style="animation-delay:0.93s"/><line x1="812" y1="220" x2="703" y2="183" class="edge" style="animation-delay:1.04s"/><line x1="719" y1="62" x2="681" y2="135" class="edge" style="animation-delay:0.75s"/><line x1="681" y1="135" x2="703" y2="183" class="edge" style="animation-delay:1.78s"/><line x1="1128" y1="248" x2="1084" y2="215" class="edge" style="animation-delay:1.82s"/><line x1="941" y1="268" x2="926" y2="157" class="edge" style="animation-delay:2.30s"/><line x1="804" y1="154" x2="703" y2="183" class="edge" style="animation-delay:3.63s"/><circle cx="951" cy="107" r="2.2" class="node" style="animation-delay:0.00s"/><circle cx="1024" cy="54" r="3.2" class="node" style="animation-delay:0.29s"/><circle cx="694" cy="78" r="4.2" class="node" style="animation-delay:0.58s"/><circle cx="994" cy="59" r="2.2" class="node" style="animation-delay:0.87s"/><circle cx="1139" cy="139" r="3.2" class="node" style="animation-delay:1.16s"/><circle cx="658" cy="74" r="4.2" class="node" style="animation-delay:1.45s"/><circle cx="1064" cy="244" r="2.2" class="node" style="animation-delay:1.74s"/><circle cx="691" cy="153" r="3.2" class="node" style="animation-delay:2.03s"/><circle cx="712" cy="247" r="4.2" class="node" style="animation-delay:2.32s"/><circle cx="680" cy="93" r="2.2" class="node" style="animation-delay:2.61s"/><circle cx="848" cy="61" r="3.2" class="node" style="animation-delay:2.90s"/><circle cx="1026" cy="55" r="4.2" class="node" style="animation-delay:0.19s"/><circle cx="846" cy="53" r="2.2" class="node" style="animation-delay:0.48s"/><circle cx="756" cy="178" r="3.2" class="node" style="animation-delay:0.77s"/><circle cx="1049" cy="103" r="4.2" class="node" style="animation-delay:1.06s"/><circle cx="740" cy="187" r="2.2" class="node" style="animation-delay:1.35s"/><circle cx="805" cy="82" r="3.2" class="node" style="animation-delay:1.64s"/><circle cx="812" cy="220" r="4.2" class="node" style="animation-delay:1.93s"/><circle cx="719" cy="62" r="2.2" class="node" style="animation-delay:2.22s"/><circle cx="681" cy="135" r="3.2" class="node" style="animation-delay:2.51s"/><circle cx="1128" cy="248" r="4.2" class="node" style="animation-delay:2.80s"/><circle cx="941" cy="268" r="2.2" class="node" style="animation-delay:0.09s"/><circle cx="1084" cy="215" r="3.2" class="node" style="animation-delay:0.38s"/><circle cx="926" cy="157" r="4.2" class="node" style="animation-delay:0.67s"/><circle cx="804" cy="154" r="2.2" class="node" style="animation-delay:0.96s"/><circle cx="703" cy="183" r="3.2" class="node" style="animation-delay:1.25s"/><circle r="3" fill="#f0abfc"><animateMotion dur="3.0s" repeatCount="indefinite" path="M951,107 L658,74"/><animate attributeName="opacity" values="0;1;0" dur="3.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#f0abfc"><animateMotion dur="3.6s" repeatCount="indefinite" path="M994,59 L1026,55"/><animate attributeName="opacity" values="0;1;0" dur="3.6s" repeatCount="indefinite"/></circle><circle r="3" fill="#f0abfc"><animateMotion dur="4.2s" repeatCount="indefinite" path="M712,247 L812,220"/><animate attributeName="opacity" values="0;1;0" dur="4.2s" repeatCount="indefinite"/></circle><circle r="3" fill="#f0abfc"><animateMotion dur="4.8s" repeatCount="indefinite" path="M846,53 L941,268"/><animate attributeName="opacity" values="0;1;0" dur="4.8s" repeatCount="indefinite"/></circle><circle r="3" fill="#f0abfc"><animateMotion dur="5.4s" repeatCount="indefinite" path="M694,78 L681,135"/><animate attributeName="opacity" values="0;1;0" dur="5.4s" repeatCount="indefinite"/></circle></g>
-  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
-    <text x="64" y="92" class="fade" fill="#94a3b8" font-size="20" letter-spacing="4" style="animation-delay:.1s">HI THERE, I'M</text>
-    <text x="60" y="166" class="fade" fill="url(#txt)" font-size="72" font-weight="800" style="animation-delay:.3s">Jayavardhan</text>
-    <text x="64" y="208" class="fade" fill="#e2e8f0" font-size="24" font-weight="600" style="animation-delay:.6s">AI Engineer  ·  LLMs from scratch to shipped</text>
-    <g class="fade" style="animation-delay:.9s" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16">
-      <rect x="64" y="234" width="420" height="38" rx="19" fill="#0b1224" stroke="#334155"/>
-      <circle cx="86" cy="253" r="5" fill="#4ade80"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
-      <text x="100" y="259" fill="#cbd5e1">now: training SelfLM (85M params)</text>
-      <rect x="452" y="243" width="9" height="19" fill="#7dd3fc" class="cursor"/>
-    </g>
-  </g>
+<g clip-path="url(#clip)"><rect width="1080" height="244" fill="url(#bg)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.5">
+<path opacity="0.29" d="M320 240 C630 260 670 -172 840 98 S1060 -42 1180 25"/>
+<path opacity="0.30" d="M320 242 C630 257 670 -162 840 101 S1060 -35 1180 30"/>
+<path opacity="0.32" d="M320 244 C630 254 670 -152 840 104 S1060 -28 1180 35"/>
+<path opacity="0.33" d="M320 246 C630 251 670 -142 840 107 S1060 -21 1180 40"/>
+<path opacity="0.35" d="M320 248 C630 248 670 -132 840 110 S1060 -14 1180 45"/>
+<path opacity="0.36" d="M320 250 C630 245 670 -122 840 113 S1060 -7 1180 50"/>
+<path opacity="0.37" d="M320 252 C630 242 670 -112 840 116 S1060 0 1180 55"/>
+<path opacity="0.39" d="M320 254 C630 239 670 -102 840 119 S1060 7 1180 60"/>
+<path opacity="0.40" d="M320 256 C630 236 670 -92 840 122 S1060 14 1180 65"/>
+<path opacity="0.42" d="M320 258 C630 233 670 -82 840 125 S1060 21 1180 70"/>
+<path opacity="0.43" d="M320 260 C630 230 670 -72 840 128 S1060 28 1180 75"/>
+<path opacity="0.44" d="M320 262 C630 227 670 -62 840 131 S1060 35 1180 80"/>
+<path opacity="0.46" d="M320 264 C630 224 670 -52 840 134 S1060 42 1180 85"/>
+<path opacity="0.47" d="M320 266 C630 221 670 -42 840 137 S1060 49 1180 90"/>
+<path opacity="0.49" d="M320 268 C630 218 670 -32 840 140 S1060 56 1180 95"/>
+<path opacity="0.50" d="M320 270 C630 215 670 -22 840 143 S1060 63 1180 100"/>
+<path opacity="0.51" d="M320 272 C630 212 670 -12 840 146 S1060 70 1180 105"/>
+<path opacity="0.53" d="M320 274 C630 209 670 -2 840 149 S1060 77 1180 110"/>
+<path opacity="0.54" d="M320 276 C630 206 670 8 840 152 S1060 84 1180 115"/>
+<path opacity="0.56" d="M320 278 C630 203 670 18 840 155 S1060 91 1180 120"/>
+<path opacity="0.57" d="M320 280 C630 200 670 28 840 158 S1060 98 1180 125"/>
+<path opacity="0.58" d="M320 282 C630 197 670 38 840 161 S1060 105 1180 130"/>
+<path opacity="0.60" d="M320 284 C630 194 670 48 840 164 S1060 112 1180 135"/>
+<path opacity="0.61" d="M320 286 C630 191 670 58 840 167 S1060 119 1180 140"/>
+<path opacity="0.63" d="M320 288 C630 188 670 68 840 170 S1060 126 1180 145"/>
+<path opacity="0.64" d="M320 290 C630 185 670 78 840 173 S1060 133 1180 150"/>
+<path opacity="0.65" d="M320 292 C630 182 670 88 840 176 S1060 140 1180 155"/>
+<path opacity="0.67" d="M320 294 C630 179 670 98 840 179 S1060 147 1180 160"/>
+<path opacity="0.68" d="M320 296 C630 176 670 108 840 182 S1060 154 1180 165"/>
+<path opacity="0.70" d="M320 298 C630 173 670 118 840 185 S1060 161 1180 170"/>
+<path opacity="0.71" d="M320 300 C630 170 670 128 840 188 S1060 168 1180 175"/>
+<path opacity="0.72" d="M320 302 C630 167 670 138 840 191 S1060 175 1180 180"/>
+<path opacity="0.74" d="M320 304 C630 164 670 148 840 194 S1060 182 1180 185"/>
+<path opacity="0.75" d="M320 306 C630 161 670 158 840 197 S1060 189 1180 190"/>
+<path opacity="0.77" d="M320 308 C630 158 670 168 840 200 S1060 196 1180 195"/>
+<path opacity="0.78" d="M320 310 C630 155 670 178 840 203 S1060 203 1180 200"/>
+<path opacity="0.79" d="M320 312 C630 152 670 188 840 206 S1060 210 1180 205"/>
+<path opacity="0.81" d="M320 314 C630 149 670 198 840 209 S1060 217 1180 210"/>
 </g>
-<rect x=".5" y=".5" width="1199" height="319" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
-</svg>
+<g font-family="Arial, sans-serif"><path stroke="#65edda" stroke-width="4" d="M52 56h38"/><text x="106" y="63" font-size="21" font-weight="bold" letter-spacing="4" fill="#65edda">AI ENGINEER</text>
+<text x="48" y="140" fill="#f5f8ff" font-size="60" font-weight="700" letter-spacing="-2">Jayavardhan Kolla</text>
+<text x="52" y="191" fill="#c4d4ef" font-size="25">Language models  ·  Retrieval  ·  Speech</text></g></g></svg>
