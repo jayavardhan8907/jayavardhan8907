@@ -4,15 +4,6 @@ I train small language models from scratch and build assistants that work with d
 
 [Connect on LinkedIn](https://www.linkedin.com/in/jayavardhan-kolla-genai) · [Browse my repositories](https://github.com/jayavardhan8907?tab=repositories)
 
-## Open source
-
-<a href="https://github.com/jayavardhan8907?achievement=pull-shark&amp;tab=achievements"><img align="right" width="92" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark"></a>
-
-**[TensorPass · AI Connect](https://github.com/tensorpass/aiconnect)** &nbsp; · &nbsp; [2 merged fixes](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Ajayavardhan8907+is%3Amerged) &nbsp; · &nbsp; [Pull Shark](https://github.com/jayavardhan8907?tab=achievements)
-
-- [**#443**](https://github.com/tensorpass/aiconnect/pull/443) Stopped cancelled runs from starting another tool or model request.
-- [**#442**](https://github.com/tensorpass/aiconnect/pull/442) Fixed image limits when several tool results reuse the same cached image.
-
 ## Selected projects
 
 ### [AI Cricket Commentary](https://github.com/jayavardhan8907/cricket-commentary)
@@ -35,6 +26,10 @@ I fine-tuned a Vision Transformer to classify lung CT images in a medical imagin
 - [Lecture notes](https://github.com/jayavardhan8907/maths_yt) turns YouTube math lectures into study notes with Distil-Whisper and Gemini.
 
 </details>
+
+## Open source
+
+In [TensorPass AI Connect](https://github.com/tensorpass/aiconnect), I fixed [cancellation handling](https://github.com/tensorpass/aiconnect/pull/443) so cancelled runs stop before the next tool or model call. I also fixed [image counting](https://github.com/tensorpass/aiconnect/pull/442) when multiple tool results reuse a cached image.
 
 ## Contributions
 
